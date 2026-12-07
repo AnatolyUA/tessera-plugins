@@ -56,6 +56,30 @@
       "runtime": "wasm",
       "versions": [
         {
+          "version": "0.2.0",
+          "api_version": {
+            "major": 0,
+            "minor": 2
+          },
+          "permissions": {
+            "network": [],
+            "folders": [],
+            "secrets": []
+          },
+          "artifacts": [
+            {
+              "target": "wasm32-wasip3",
+              "url": "https://github.com/AnatolyUA/tessera-plugins/releases/download/tessera.fake-grid-wasm-v0.2.0/tessera.fake-grid-wasm-0.2.0-wasm32-wasip3.wasm",
+              "size": 299451,
+              "sha256": "34f43a8c284fa904ea148a55685028a117254f4b62a1a898018f30e66efb8529",
+              "signature": {
+                "key": "anatolyua-2026-12",
+                "value": "bn4j7UvCgslNk046h9YYadpcogqFFpvOCAaaiWakFPnq5V5dnt6kWH3jK2mfC89QbPzcdEacaV3xmtSGR+ZwBg=="
+              }
+            }
+          ]
+        },
+        {
           "version": "0.1.0",
           "api_version": {
             "major": 0,
