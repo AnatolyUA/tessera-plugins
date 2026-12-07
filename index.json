@@ -12,5 +12,74 @@
       ]
     }
   ],
-  "plugins": []
+  "plugins": [
+    {
+      "id": "tessera.conformance",
+      "name": "Conformance",
+      "description": "The reference plugin of the runtime conformance suite.",
+      "publisher": "anatolyua",
+      "runtime": "process",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "api_version": {
+            "major": 0,
+            "minor": 1
+          },
+          "permissions": {
+            "network": [],
+            "folders": [],
+            "secrets": [
+              "token"
+            ]
+          },
+          "artifacts": [
+            {
+              "target": "aarch64-apple-darwin",
+              "url": "https://github.com/AnatolyUA/tessera-plugins/releases/download/tessera.conformance-v0.1.0/tessera.conformance-0.1.0-aarch64-apple-darwin",
+              "size": 2536240,
+              "sha256": "05bb5d3aa5663afb0af1bb2f6a4736474ebf1724b787833e93ae67ea552bd6d7",
+              "signature": {
+                "key": "anatolyua-2026-12",
+                "value": "ZZdbYusTnaXLDyslpR9KZyXYCCukHHspA5TAQ/fNg6j8WYmCWcAB00hlljI7A6uCY5yvzuOIS/6JTIxiklReDA=="
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tessera.fake-grid-wasm",
+      "name": "Fake Grid (WASM)",
+      "description": "The generated 100,000-row table, served by a sandboxed WASM component.",
+      "publisher": "anatolyua",
+      "runtime": "wasm",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "api_version": {
+            "major": 0,
+            "minor": 1
+          },
+          "permissions": {
+            "network": [],
+            "folders": [],
+            "secrets": []
+          },
+          "artifacts": [
+            {
+              "target": "wasm32-wasip3",
+              "url": "https://github.com/AnatolyUA/tessera-plugins/releases/download/tessera.fake-grid-wasm-v0.1.0/tessera.fake-grid-wasm-0.1.0-wasm32-wasip3.wasm",
+              "size": 230952,
+              "sha256": "938f6c445b4a18a62014d721ced467a5bab2be486fa63cbba189a44efab90ce9",
+              "signature": {
+                "key": "anatolyua-2026-12",
+                "value": "GBo8QeZ32KjxnhHX7/4p6OsBkid5zIPvmN9e7btx8ye7/+Hy+0lA04XugJe6FkRaaQGbgliWCQzuixV68fbKCw=="
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
