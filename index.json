@@ -80,6 +80,54 @@
           ]
         }
       ]
+    },
+    {
+      "id": "tessera.postgres",
+      "name": "PostgreSQL",
+      "description": "Browse PostgreSQL databases: saved connections, a tree of databases, schemas and tables, and table grids you can sort, filter and edit.",
+      "publisher": "anatolyua",
+      "runtime": "process",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "api_version": {
+            "major": 0,
+            "minor": 2
+          },
+          "permissions": {
+            "network": [
+              "*:*"
+            ],
+            "folders": [],
+            "secrets": [
+              "password.*"
+            ],
+            "data_dir": true
+          },
+          "artifacts": [
+            {
+              "target": "aarch64-apple-darwin",
+              "url": "https://github.com/AnatolyUA/tessera-plugins/releases/download/tessera.postgres-v0.1.0/tessera.postgres-0.1.0-aarch64-apple-darwin",
+              "size": 6151680,
+              "sha256": "2baa2ea8d3c16234fb229f1a2c6324641bdb49fafc41a550cd5944fd581abdd6",
+              "signature": {
+                "key": "anatolyua-2026-12",
+                "value": "a9qpcu8uLt9LxoY6ml15HvgfZ45C5lgnCJb0Tnu1Dl3bmrfnVf7lH2bom34angGfIUKbhzC6QByPN5m4xFA2DQ=="
+              }
+            },
+            {
+              "target": "x86_64-pc-windows-msvc",
+              "url": "https://github.com/AnatolyUA/tessera-plugins/releases/download/tessera.postgres-v0.1.0/tessera.postgres-0.1.0-x86_64-pc-windows-msvc.exe",
+              "size": 5507584,
+              "sha256": "c4b2e80576ab2674e99f437b7d7fcca91b67e540df3e83679635d106eda75f68",
+              "signature": {
+                "key": "anatolyua-2026-12",
+                "value": "0Mhq0xIp/bfXnI9dVz5aVBP4nGwiul+yaLrvqKyQWqAutx2yHtGhUtIamUbJn/UxQ3NauIdoSNDFwi/A+ok3Cw=="
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }
