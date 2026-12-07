@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "publishers": [
+    {
+      "id": "anatolyua",
+      "name": "AnatolyUA",
+      "keys": [
+        {
+          "id": "anatolyua-2026-12",
+          "public_key": "naRb83feEAcuysRKYulDKxewg/6kgG4A60Aamp4TIEM="
+        }
+      ]
+    }
+  ],
+  "plugins": []
+}
