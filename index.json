@@ -108,10 +108,49 @@
     {
       "id": "tessera.postgres",
       "name": "PostgreSQL",
-      "description": "Browse PostgreSQL databases: saved connections, a tree of databases, schemas and tables, and table grids you can sort, filter and edit.",
+      "description": "Browse PostgreSQL databases: saved connections, a tree of databases, schemas and tables that shows at once from a schema cache synced in the background, and table grids you can sort, filter and edit.",
       "publisher": "anatolyua",
       "runtime": "process",
       "versions": [
+        {
+          "version": "0.2.0",
+          "api_version": {
+            "major": 0,
+            "minor": 3
+          },
+          "permissions": {
+            "network": [
+              "*:*"
+            ],
+            "folders": [],
+            "secrets": [
+              "password.*"
+            ],
+            "data_dir": true
+          },
+          "artifacts": [
+            {
+              "target": "aarch64-apple-darwin",
+              "url": "https://github.com/AnatolyUA/tessera-plugins/releases/download/tessera.postgres-v0.2.0/tessera.postgres-0.2.0-aarch64-apple-darwin",
+              "size": 27775600,
+              "sha256": "5db8308faec85f047211060ac1f85ad4d7d7b269f776c5a7afc37f903b143368",
+              "signature": {
+                "key": "anatolyua-2026-12",
+                "value": "OugrcG7vfgk/CEkth22NzIOTjxBMPB5wHqE9w7kbjSalqqu6LcQBlFeRggfPJo6JwFX5d7ehGuxt/7h4cnREAQ=="
+              }
+            },
+            {
+              "target": "x86_64-pc-windows-msvc",
+              "url": "https://github.com/AnatolyUA/tessera-plugins/releases/download/tessera.postgres-v0.2.0/tessera.postgres-0.2.0-x86_64-pc-windows-msvc.exe",
+              "size": 27868160,
+              "sha256": "95cae44382b4a08c77f86d2ffbaa6706f168a820e5a4ec96a86f0dd0177dcd85",
+              "signature": {
+                "key": "anatolyua-2026-12",
+                "value": "PEsuyIuijrcw/lBnW/XAQT7pYJfc/TV4vfYgYMkRF0BTh/zj0/t9ackgy+qdqxq1UZi3KclMp9DH++dTboaLBQ=="
+              }
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "api_version": {
