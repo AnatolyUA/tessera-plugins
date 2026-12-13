@@ -113,6 +113,45 @@
       "runtime": "process",
       "versions": [
         {
+          "version": "0.2.1",
+          "api_version": {
+            "major": 0,
+            "minor": 3
+          },
+          "permissions": {
+            "network": [
+              "*:*"
+            ],
+            "folders": [],
+            "secrets": [
+              "password.*"
+            ],
+            "data_dir": true
+          },
+          "artifacts": [
+            {
+              "target": "aarch64-apple-darwin-tessera-min-0.1.1",
+              "url": "https://github.com/AnatolyUA/tessera-plugins/releases/download/tessera.postgres-v0.2.1/tessera.postgres-0.2.1-aarch64-apple-darwin-tessera-min-0.1.1",
+              "size": 27817328,
+              "sha256": "2b7760a214be2f8049c91b38e79f99884d9b9aeec6299649e19a7bcef9e8d876",
+              "signature": {
+                "key": "anatolyua-2026-12",
+                "value": "iKJJDMJXw3ZPyC4/ALwyyATI19cxE/UMdjuu4q+ML9JSeuTvnMrzAxMAN0VIuLnJczf5L8tyDWG/NnmQxil5Aw=="
+              }
+            },
+            {
+              "target": "x86_64-pc-windows-msvc-tessera-min-0.1.1",
+              "url": "https://github.com/AnatolyUA/tessera-plugins/releases/download/tessera.postgres-v0.2.1/tessera.postgres-0.2.1-x86_64-pc-windows-msvc-tessera-min-0.1.1.exe",
+              "size": 27862016,
+              "sha256": "2f232696fe6672e66100521025f304849a6f4c78fa7f12ad37e1927e801618ee",
+              "signature": {
+                "key": "anatolyua-2026-12",
+                "value": "52hv/gQwsQ4dch91JOJRqCzFPy7hzd9D1MZu+/hdJFxPpNVWgMczJbOYJNksFQdnIRq8GLWqmAz48EM/PM4oDw=="
+              }
+            }
+          ]
+        },
+        {
           "version": "0.2.0",
           "api_version": {
             "major": 0,
